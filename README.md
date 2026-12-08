@@ -1,5 +1,7 @@
 # Secondary Motion Baker
 
+[![CI](https://github.com/litwinowkirill2026-coder/blender-secondary-motion/actions/workflows/ci.yml/badge.svg)](https://github.com/litwinowkirill2026-coder/blender-secondary-motion/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/litwinowkirill2026-coder/blender-secondary-motion)](https://github.com/litwinowkirill2026-coder/blender-secondary-motion/releases/latest) ![Blender 4.4+](https://img.shields.io/badge/Blender-4.4%2B-orange)
+
 **Physically based follow-through for antennas, chains, hoses, flags and any prop that should react when its carrier moves, with seamless loops.**
 
 ![Antennas and a flag reacting to a bumpy drive](docs/demo.gif)
@@ -30,7 +32,7 @@ where `a_local` is the pivot acceleration in the object's own axes and `L` is th
 
 Blender 4.4 or newer (tested on 5.3).
 
-1. Download the ZIP from *Releases* (or zip this folder).
+1. Download the ZIP from [Releases](../../releases/latest).
 2. *Edit → Preferences → Get Extensions → ⌄ → Install from Disk…*
 
 ## Usage
