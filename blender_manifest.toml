@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "secondary_motion"
+version = "1.0.0"
+name = "Secondary Motion Baker"
+tagline = "Physically based sway for props, with seamless loops"
+maintainer = "Kirill Litvinov"
+type = "add-on"
+website = "https://github.com/litwinowkirill2026-coder/blender-secondary-motion"
+
+tags = ["Animation", "Physics"]
+
+blender_version_min = "4.4.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Kirill Litvinov"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/tests/", "/docs/", "*.zip", "/.github/"]
